@@ -7,16 +7,16 @@ Une machine Debian SID [1] est installée dans le réseau local du Greta (machin
 
 En autres, cette machine dispose des services suivants :
 
-apache2 v2.4.10-8
-php v5.6.3
-mysql-server v5.5.40
-mysql-workbench v6.2.3
-phpmyadmin v4.2.12
-tomcat v8.0.14
-openssh-server v1.6.7  
+- apache2 v2.4.10-8
+- php v5.6.3
+- mysql-server v5.5.40
+- mysql-workbench v6.2.3
+- phpmyadmin v4.2.12
+- tomcat v8.0.14
+- openssh-server v1.6.7  
 
 
-Adresse côté LAN : **192.168.92.10 ** 
+Adresse côté LAN : **192.168.92.10 **   
 FQDN côté LAN : **sio92250.no-ip.org**
 
 
