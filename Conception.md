@@ -1,7 +1,7 @@
 
 
 
-###1 - Le candidat peut s'inscrire sur le site et recevoir un mail de confirmation pour valider.
+###Le candidat peut s'inscrire sur le site et recevoir un mail de confirmation pour valider.
 ***
 
 Le site est présenté sur une page d'accueil **index.html**, où un lien est disponible pour l'inscription **FormulaireInscription.jsp**. C'est la servlet **Inscrire.java** qui va permettre de faire ce lien.  
