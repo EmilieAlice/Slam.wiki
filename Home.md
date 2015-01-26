@@ -28,6 +28,7 @@ pour accéder à la page par défaut du serveur Apache2, vous devrez - depuis l'
 pour administrer cette machine par ssh depuis l'extérieur, vous devrez indiquer à votre client ssh (PuTty [2], par exemple), **sio92250.no-ip.org:10022**. Via ssh, il est également possible de profiter de scp et de sftp en utilisant, par exemple, le logiciel WinSCP [3]).
 
 Informations de connexion :
+
 - user = **root**
 - password = **greta**
 
@@ -44,7 +45,8 @@ Gmail du projet :
 login : **lagarenne2015@gmail.com**
 mdp : **azerty2015**
 
-Une base de test sur le serveur MYSQL a été pour les tests. Il y a bien sur l'utilisateur root d'activé avec tout les privilèges. Un utilisateur Slam avec un mot de passe sio2015 a également été crée. Il a seulement le droit de faire des SELECT.
+Une base de test sur le serveur MYSQL a été pour les tests. Il y a bien sur l'utilisateur root d'activé avec tout les privilèges.  
+Un utilisateur Slam avec un mot de passe sio2015 a également été crée. Il a seulement le droit de faire des SELECT.
 
 [1] https://wiki.debian.org/fr/DebianUnstable#Introduction
 [2] http://www.putty.org/
