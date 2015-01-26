@@ -16,8 +16,8 @@ tomcat v8.0.14
 openssh-server v1.6.7  
 
 
-Adresse côté LAN : 192.168.92.10  
-FQDN côté LAN : sio92250.no-ip.org
+Adresse côté LAN : **192.168.92.10 ** 
+FQDN côté LAN : **sio92250.no-ip.org**
 
 
 Par ailleurs, les ports suivants sont redirigés sur le modem/routeur :  
@@ -31,6 +31,7 @@ Pour accéder à la page par défaut du serveur Apache2, vous devrez - depuis l'
 
 Pour administrer cette machine par ssh depuis l'extérieur, vous devrez indiquer à votre client ssh (PuTty [2], par exemple), **sio92250.no-ip.org:10022**.  
 Via ssh, il est également possible de profiter de scp et de sftp en utilisant, par exemple, le logiciel WinSCP [3]).
+
 
 Informations de connexion :
 
@@ -49,8 +50,8 @@ Git du projet :
 
 Gmail du projet :
 
-login : **lagarenne2015@gmail.com**
-mdp : **azerty2015**
+- login : **lagarenne2015@gmail.com**
+- mdp : **azerty2015**
 
 Une base de test sur le serveur MYSQL a été pour les tests. Il y a bien sur l'utilisateur root d'activé avec tout les privilèges.  
 Un utilisateur Slam avec un mot de passe sio2015 a également été crée. Il a seulement le droit de faire des SELECT.
