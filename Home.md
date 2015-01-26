@@ -27,7 +27,7 @@ adresse WAN, tcp 10022 => adresse LAN, tcp 22
 
 
 Par exemple :  
-Pour accéder à la page par défaut du serveur Apache2, vous devrez - depuis l'extérieur, saisir dans votre navigateur l'adresse suivante :** http://sio92250.no-ip.org:10080/**;
+Pour accéder à la page par défaut du serveur Apache2, vous devrez - depuis l'extérieur, saisir dans votre navigateur l'adresse suivante : **http://sio92250.no-ip.org:10080/**;
 
 Pour administrer cette machine par ssh depuis l'extérieur, vous devrez indiquer à votre client ssh (PuTty [2], par exemple), **sio92250.no-ip.org:10022**.  
 Via ssh, il est également possible de profiter de scp et de sftp en utilisant, par exemple, le logiciel WinSCP [3]).
