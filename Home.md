@@ -16,7 +16,7 @@ En autres, cette machine dispose des services suivants :
 - openssh-server v1.6.7  
 
 
-Adresse côté LAN : **192.168.92.10 **  
+Adresse côté LAN : **192.168.92.10**  
 FQDN côté LAN : **sio92250.no-ip.org**
 
 
