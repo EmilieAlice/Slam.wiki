@@ -28,21 +28,21 @@ pour accéder à la page par défaut du serveur Apache2, vous devrez - depuis l'
 pour administrer cette machine par ssh depuis l'extérieur, vous devrez indiquer à votre client ssh (PuTty [2], par exemple), **sio92250.no-ip.org:10022**. Via ssh, il est également possible de profiter de scp et de sftp en utilisant, par exemple, le logiciel WinSCP [3]).
 
 Informations de connexion :
-**- user = root**
-**- password = greta**
+- user = **root**
+- password = **greta**
 
 Les différents accès :
-**- putty hote : sio92250.no-ip.org port : 10022**
-**- accès sftp (avec filezilla) hote : sftp://sio92250.no-ip.org utilisateur : root mot de passe : greta**
-**- le dossier ou déposer les WAR : /var/lib/tomcat8/webapps**
+- putty hote : **sio92250.no-ip.org port : 10022**
+- accès sftp (avec filezilla) hote : **sftp://sio92250.no-ip.org utilisateur : root mot de passe : greta**
+- le dossier ou déposer les WAR : **/var/lib/tomcat8/webapps**
 
 Git du projet :
 **https://github.com/EmilieAlice/Slam.git**
 (vous seront demandés vos identifiants et mots de passe)
 
 Gmail du projet :
-**login : lagarenne2015@gmail.com**
-**mdp : azerty2015**
+login : **lagarenne2015@gmail.com**
+mdp : **azerty2015**
 
 Une base de test sur le serveur MYSQL a été pour les tests. Il y a bien sur l'utilisateur root d'activé avec tout les privilèges. Un utilisateur Slam avec un mot de passe sio2015 a également été crée. Il a seulement le droit de faire des SELECT.
 
