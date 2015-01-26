@@ -56,6 +56,6 @@ Gmail du projet :
 Une base de test sur le serveur MYSQL a été pour les tests. Il y a bien sur l'utilisateur root d'activé avec tout les privilèges.  
 Un utilisateur Slam avec un mot de passe sio2015 a également été crée. Il a seulement le droit de faire des SELECT.
 
-[1] https://wiki.debian.org/fr/DebianUnstable#Introduction
-[2] http://www.putty.org/
-[3] http://winscp.net/eng/docs/lang:fr
+[1] https://wiki.debian.org/fr/DebianUnstable#Introduction  
+[2] http://www.putty.org/  
+[3] http://winscp.net/eng/docs/lang:fr  
